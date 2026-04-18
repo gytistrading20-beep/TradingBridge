@@ -1,0 +1,73 @@
+2026-04-15 11:20:54,835 - INFO - Application starting...
+2026-04-15 11:20:55,193 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-15 11:22:29,774 - INFO - [ERROR] Failed to retrieve ngrok public URL after 30 seconds.
+2026-04-15 11:26:50,668 - INFO - [INFO] ngrok process stopped.
+2026-04-15 11:26:50,818 - INFO - [INFO] ngrok process stopped.
+2026-04-15 11:26:50,828 - INFO - Application exiting with code 0
+2026-04-15 11:38:30,729 - INFO - Application starting...
+2026-04-15 11:38:30,916 - ERROR - An unexpected error occurred during startup.
+Traceback (most recent call last):
+  File "logging\config.py", line 583, in configure
+  File "logging\config.py", line 693, in configure_formatter
+  File "logging\config.py", line 487, in configure_custom
+  File "uvicorn\logging.py", line 42, in __init__
+AttributeError: 'NoneType' object has no attribute 'isatty'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "main.py", line 82, in main
+    srv = server.start_server(host="127.0.0.1", port=8000, mt5_mgr=mt5_mgr, log_cb=log_cb)
+  File "server.py", line 113, in start_server
+    config = uvicorn.Config(app, host=host, port=port, log_level="critical", access_log=False)
+  File "uvicorn\config.py", line 280, in __init__
+  File "uvicorn\config.py", line 372, in configure_logging
+  File "logging\config.py", line 946, in dictConfig
+  File "logging\config.py", line 586, in configure
+ValueError: Unable to configure formatter 'default'
+
+2026-04-15 11:41:59,434 - INFO - Application starting...
+2026-04-15 11:41:59,804 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-15 11:42:30,081 - INFO - Application starting...
+2026-04-15 11:42:30,431 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-15 11:44:04,819 - INFO - [ERROR] Failed to retrieve ngrok public URL after 30 seconds.
+2026-04-15 11:47:31,868 - INFO - Application starting...
+2026-04-15 11:47:32,280 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-15 11:49:06,618 - INFO - [ERROR] Failed to retrieve ngrok public URL after 30 seconds.
+2026-04-15 21:40:24,163 - INFO - Application starting...
+2026-04-15 21:40:26,221 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-15 21:40:28,101 - INFO - [SUCCESS] ngrok tunnel established: https://rhizomorphous-galvanoplastic-helga.ngrok-free.dev
+2026-04-15 21:43:00,883 - INFO - [WARNING] Non-JSON webhook received.
+Fix your TradingView alert message to use JSON format.
+Body received: BTC Directional Trend + Trailing SL (200, 20, 14, 2): order buy @ 0.00173 filled on BTCUSD. New strategy position is 0.00173
+2026-04-15 21:43:10,364 - INFO - [WARNING] Non-JSON webhook received.
+Fix your TradingView alert message to use JSON format.
+Body received: BTC Directional Trend + Trailing SL (200, 20, 14, 2): order sell @ 0.00173 filled on BTCUSD. New strategy position is 0
+2026-04-15 21:47:14,060 - INFO - [INFO] ngrok process stopped.
+2026-04-15 21:47:14,074 - INFO - Application exiting with code 0
+2026-04-16 02:30:56,447 - INFO - Application starting...
+2026-04-16 02:30:56,553 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-16 02:31:02,431 - INFO - [INFO] ngrok process stopped.
+2026-04-16 02:31:02,433 - INFO - Application exiting with code 0
+2026-04-16 18:33:30,030 - INFO - Application starting...
+2026-04-16 18:33:30,727 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-16 18:33:34,656 - INFO - [SUCCESS] ngrok tunnel established: https://rhizomorphous-galvanoplastic-helga.ngrok-free.dev
+2026-04-16 18:34:34,204 - INFO - [INFO] ngrok process stopped.
+2026-04-16 18:34:34,220 - INFO - Application exiting with code 0
+2026-04-16 18:43:28,423 - INFO - Application starting...
+2026-04-16 18:43:28,987 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-16 18:43:30,858 - INFO - [SUCCESS] ngrok tunnel established: https://rhizomorphous-galvanoplastic-helga.ngrok-free.dev
+2026-04-16 18:43:34,003 - INFO - [INFO] ngrok process stopped.
+2026-04-16 18:43:34,018 - INFO - Application exiting with code 0
+2026-04-16 18:58:58,329 - INFO - Application starting...
+2026-04-16 18:58:59,254 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-16 18:59:01,181 - INFO - [SUCCESS] ngrok tunnel established: https://rhizomorphous-galvanoplastic-helga.ngrok-free.dev
+2026-04-16 19:12:46,119 - INFO - [INFO] ngrok process stopped.
+2026-04-16 19:12:46,141 - INFO - Application exiting with code 0
+2026-04-18 02:55:58,457 - INFO - Application starting...
+2026-04-18 02:56:00,137 - INFO - [INFO] Starting ngrok on port 8000...
+2026-04-18 02:56:02,037 - INFO - [SUCCESS] ngrok tunnel established: https://rhizomorphous-galvanoplastic-helga.ngrok-free.dev
+2026-04-18 02:59:54,834 - INFO - [INFO] ngrok process stopped.
+2026-04-18 02:59:54,850 - INFO - Application exiting with code 0
+2026-04-18 03:11:00,894 - INFO - Application starting...
+2026-04-18 03:11:01,156 - WARNING - Another instance is already running: (16448, 'GYTISCLAY', 'TradingBridge')

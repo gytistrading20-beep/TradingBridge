@@ -1,0 +1,59 @@
+{
+    "execution": {
+        "lot_mode": "fixed",
+        "fixed_lot": 0.03,
+        "risk_percent": 1.0,
+        "hybrid_lot_cap": 0.03,
+        "slippage": 100,
+        "auto_reverse": true
+    },
+    "safeguards": {
+        "max_open_trades": 10,
+        "max_trades_per_symbol": 1,
+        "duplicate_signal_window_seconds": 5,
+        "cooldown_seconds": 15,
+        "max_daily_loss": 0.0,
+        "equity_protection_percent": 0.0,
+        "max_spread_pips": 0.0,
+        "session_filter_enabled": false,
+        "session_start": "00:00",
+        "session_end": "23:59",
+        "session_timezone": "UTC"
+    },
+    "stop_loss": {
+        "enabled": true,
+        "mode": "fixed_pips",
+        "fixed_pips": 10.0,
+        "atr_period": 14,
+        "atr_multiplier": 1.5,
+        "atr_timeframe": "M15"
+    },
+    "take_profit": {
+        "enabled": true,
+        "mode": "risk_reward",
+        "fixed_pips": 20.0,
+        "risk_reward_ratio": 2.0
+    },
+    "trailing": {
+        "enabled": true,
+        "mode": "fixed",
+        "fixed_pips": 10.0,
+        "break_even_trigger_pips": 10.0,
+        "break_even_offset_pips": 1.0,
+        "trail_after_break_even_pips": 8.0,
+        "step_trigger_pips": 10.0,
+        "step_size_pips": 5.0
+    },
+    "integrations": {
+        "ngrok_authtoken": "3AWEzY8BowiYb389ZZuF83VG3xb_5aech2i25Limm8A2wxguz",
+        "symbol_mapping_text": "",
+        "symbol_map": {}
+    },
+    "automation": {
+        "paused": false
+    },
+    "logging": {
+        "verbose": true,
+        "max_events": 500
+    }
+}
